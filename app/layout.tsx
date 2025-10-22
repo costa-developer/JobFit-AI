@@ -1,0 +1,18 @@
+// app/layout.tsx
+import './globals.css';
+import ClientLayout from './clientLayout';
+
+export const metadata = {
+  title: 'AI Resume Analyzer',
+  description: 'Analyze resumes using AI',
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <body>
+        <ClientLayout>{children}</ClientLayout>
+      </body>
+    </html>
+  );
+}
