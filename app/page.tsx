@@ -34,7 +34,7 @@ export default function Home() {
   }, []);
 
   return (
-    <main className="bg-[url('/images/bg.jpg')] bg-cover">
+    <main className="bg-[url('/images/bg.jpg')] bg-cover p-2">
       <Navbar />
       <section className="main-section">
         <div className="page-heading py-16">
