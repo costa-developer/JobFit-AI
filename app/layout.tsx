@@ -1,6 +1,7 @@
 // app/layout.tsx
 import './globals.css';
 import ClientLayout from './clientLayout';
+import { Analytics } from "@vercel/analytics/next"
 
 export const metadata = {
   title: 'AI Resume Analyzer',
@@ -15,6 +16,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="en">
       <body>
         <ClientLayout>{children}</ClientLayout>
+        <Analytics />
       </body>
     </html>
   );
