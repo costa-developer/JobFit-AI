@@ -5,6 +5,9 @@ import ClientLayout from './clientLayout';
 export const metadata = {
   title: 'AI Resume Analyzer',
   description: 'Analyze resumes using AI',
+  icons: {
+    icon: '/favicon.png',
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
