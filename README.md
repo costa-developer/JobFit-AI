@@ -1,85 +1,42 @@
----
+title: "JobFitAI Resume"
+description: "JobFitAI Resume is a web app that helps users build and showcase their professional resumes using AI-powered insights and modern web technologies."
 
-# JobFitAI Resume
+features:
+  - "Interactive resume builder"
+  - "AI-driven job fit analysis"
+  - "Export / download resume (PDF)"
+  - "Responsive design for all devices"
+  - "Clean, modern UI"
 
-**JobFitAI Resume** is a web app that helps users build and showcase their professional resumes using AI-powered insights and modern web technologies.
+tech_stack:
+  - "Next.js (React)"
+  - "TypeScript / JavaScript"
+  - "Tailwind CSS"
+  - "AI / ML backend (for job-fit predictions)"
+  - "APIs for data integration"
 
-## 🚀 Features
+getting_started:
+  - "Clone the repo: git clone https://github.com/your-username/jobfitairesume.git && cd jobfitairesume"
+  - "Install dependencies: npm install or yarn install"
+  - "Set up environment variables in .env.local: NEXT_PUBLIC_API_URL=your_api_url, AI_API_KEY=your_ai_key"
+  - "Run development server: npm run dev or yarn dev, visit http://localhost:3000"
 
-* Interactive resume builder
-* AI‑driven job fit analysis
-* Export / download resume (PDF)
-* Responsive design for all devices
-* Clean, modern UI
+usage:
+  - "Fill out your profile: education, work experience, skills"
+  - "Use the AI-powered Job Fit tool to see how your resume aligns with job roles"
+  - "Export or share your resume"
 
-## 🛠 Tech Stack
+contributing:
+  - "Fork the repository"
+  - "Create a feature branch (git checkout -b feature/my-feature)"
+  - "Commit your changes (git commit -m 'Add new feature')"
+  - "Push to your fork (git push origin feature/my-feature)"
+  - "Open a Pull Request"
 
-* Next.js (React)
-* TypeScript / JavaScript
-* Tailwind CSS (or another styling framework)
-* AI / ML backend (for job-fit predictions)
-* APIs for data integration
+future_enhancements:
+  - "More AI-driven insights (skills gap analysis, job role recommendations)"
+  - "Multiple resume templates"
+  - "Collaboration / sharing with others (e.g., career coaches)"
+  - "Integration with LinkedIn or other job platforms"
 
-## 📦 Getting Started
-
-1. **Clone the repo**
-
-   ```bash
-   git clone https://github.com/your‑username/jobfitairesume.git  
-   cd jobfitairesume  
-   ```
-
-2. **Install dependencies**
-
-   ```bash
-   npm install  
-   # or  
-   yarn install  
-   ```
-
-3. **Set up environment variables**
-   Create a `.env.local` file:
-
-   ```env
-   NEXT_PUBLIC_API_URL=your_api_url  
-   AI_API_KEY=your_ai_key  
-   ```
-
-4. **Run development server**
-
-   ```bash
-   npm run dev  
-   # or  
-   yarn dev  
-   ```
-
-   Visit `http://localhost:3000` to view the app.
-
-## 📈 Usage
-
-* Fill out your profile: education, work experience, skills
-* Use the AI-powered “Job Fit” tool to get insights on how well your resume aligns with specific job roles
-* Export or share your resume
-
-## 🤝 Contributing
-
-Contributions are welcome! To contribute:
-
-* Fork the repository
-* Create a feature branch (`git checkout -b feature/my-feature`)
-* Commit your changes (`git commit -m 'Add new feature'`)
-* Push to your fork (`git push origin feature/my-feature`)
-* Open a Pull Request
-
-## 💡 Future Enhancements
-
-* More AI‑driven insights (skills gap analysis, job role recommendations)
-* Multiple resume templates
-* Collaboration / sharing with others (e.g., career coaches)
-* Integration with LinkedIn or other job platforms
-
-## 📄 License
-
-Specify your license here (e.g., MIT).
-
----
+license: "MIT"
